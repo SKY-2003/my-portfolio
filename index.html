@@ -23,9 +23,11 @@
             <ul>
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
+                
             </ul>
         </nav>
     </header>
@@ -76,6 +78,42 @@
             and improving my technical skills.
         </p>
     </section>
+
+
+<section id="education" class="reveal">
+
+    <h1>Education</h1>
+
+    <div class="education-container">
+
+        <div class="education-card">
+            <h2>B.Tech - Computer Science and Engineering</h2>
+            <h3>Malla Reddy Institute of Technology</h3>
+            <p>Maisammaguda, Hyderabad</p>
+            <p>2022 - 2026</p>
+            <strong>CGPA: 7.5</strong>
+        </div>
+
+        <div class="education-card">
+            <h2>Intermediate</h2>
+            <h3>Chaitanya Junior College</h3>
+            <p>Shankarpally</p>
+            <p>2020 - 2022</p>
+            <strong>Marks: 599</strong>
+        </div>
+
+        <div class="education-card">
+            <h2>SSC - Secondary School Certificate</h2>
+            <h3>Sri Vivekananda High School</h3>
+            <p>Shankarpally</p>
+            <p>Completed: 2020</p>
+            <strong>CGPA: 9.5</strong>
+        </div>
+
+    </div>
+
+</section>
+
 
 
 
@@ -235,8 +273,9 @@ typeEffect();
 
 
 <script>
+
 const revealSections = document.querySelectorAll(
-    "#about, #skills, #projects, #contact"
+    "#about, #education, #skills, #projects, #contact"
 );
 
 revealSections.forEach(section => {
@@ -260,6 +299,7 @@ const revealObserver = new IntersectionObserver(
 revealSections.forEach(section => {
     revealObserver.observe(section);
 });
+
 </script>
 </body>
 </html>
